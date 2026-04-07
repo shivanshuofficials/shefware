@@ -359,10 +359,7 @@ const Home = () => {
                 key={solution.title} 
                 className={`solution-card solution-card-${index + 1}`}
                 style={{
-                  borderTop: `4px solid ${solution.borderColor}`,
-                  left: solution.position.left,
-                  right: solution.position.right,
-                  top: solution.position.top
+                  borderTop: `4px solid ${solution.borderColor}`
                 }}
               >
                 <div className="solution-shadow"></div>
@@ -400,7 +397,7 @@ const Home = () => {
                     </svg>
                   </div>
                   <div className="benefit-text">
-                    <span style={{ width: benefit.width }}>{benefit.title}</span>
+                    <span>{benefit.title}</span>
                   </div>
                 </div>
               ))}

@@ -358,10 +358,6 @@ const Services = () => {
             <div 
               key={service.title} 
               className="service-item"
-              style={{
-                left: service.position.left,
-                top: service.position.top
-              }}
             >
               <div className="service-icon-container">
                 <img 
@@ -414,7 +410,7 @@ const Services = () => {
                     </svg>
                   </div>
                   <div className="benefit-text">
-                    <span style={{ width: benefit.width }}>{benefit.title}</span>
+                    <span>{benefit.title}</span>
                   </div>
                 </div>
               ))}
